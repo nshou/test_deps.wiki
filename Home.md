@@ -1,1 +1,4 @@
-Welcome to the test_deps wiki!
+# Wishlist
+* Timeout
+* Dependency cycle detection
+* Regex support for alias name
